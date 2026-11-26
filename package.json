@@ -1,0 +1,52 @@
+{
+  "name": "dsh-file-search",
+  "version": "0.1.0",
+  "description": "本地文件全文搜索（file_search）：在 Code 目录、桌面、下载、DSH 工作区搜索文本文件，返回命中文件、行号与上下文；只读、零依赖、纯本地。",
+  "license": "MIT",
+  "type": "module",
+  "main": "./lib/index.mjs",
+  "exports": {
+    ".": "./lib/index.mjs"
+  },
+  "files": [
+    "lib",
+    "cordis.patch.yml",
+    "README.md",
+    "README.en.md",
+    "LICENSE",
+    "CHANGELOG.md"
+  ],
+  "homepage": "https://github.com/li1378380/dsh-file-search#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/li1378380/dsh-file-search.git"
+  },
+  "bugs": {
+    "url": "https://github.com/li1378380/dsh-file-search/issues"
+  },
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "deepseek-harness",
+    "search",
+    "files",
+    "full-text",
+    "grep"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "scripts": {
+    "selfcheck": "node scripts/selfcheck.mjs",
+    "test": "node scripts/test.mjs"
+  },
+  "engines": {
+    "node": "^22.19 || >=24",
+    "dsh": ">=0.2.2-rc.1 <0.2.3-0"
+  },
+  "peerDependencies": {
+    "@deepseek-ai/dsh-tools": ">=0.2.2-rc.1 <0.3.0-0"
+  }
+}
